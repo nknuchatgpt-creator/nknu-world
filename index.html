@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高師大紙模型世界 · NKNU papercraft campus</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #cfd0a4; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  .hint { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%);
+          font: 600 14px/1.4 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', sans-serif;
+          color: #fff6e4; opacity: .9; letter-spacing: .06em; pointer-events: none; text-shadow: 0 1px 3px #5a3a20; white-space: nowrap; }
+</style>
+<!-- "papercraft/" points at this folder (it holds lib/); three.js r187 from jsDelivr -->
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js", "papercraft/": "./" } }</script>
+</head>
+<body>
+<div class="hint" id="hint">方向鍵 / WASD 在校園散步 · 拖曳環顧 · F 鍵把世界摺平再立起<br><small>校園配置：© OpenStreetMap contributors (ODbL)</small></div>
+<!-- 國立高雄師範大學 和平校區 as a pop-up paper campus. harness.js is the kit's fixed harness; scene.js is this world.
+     Serve this folder over http and open it. ?capture ?test ?mood=golden|dusk|night ?still ?diag=key ?ss=2 -->
+<script type="module" src="./scene.js"></script>
+</body>
+</html>
