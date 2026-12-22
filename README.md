@@ -2,7 +2,7 @@
 
 國立高雄師範大學和平校區（含師大附中）的立體紙模型校園。每棟建築都依實際位置擺放，可以帶著學生在校園裡散步。
 
-**線上體驗：<https://fank1225.github.io/nknu-world/>**
+**線上體驗：<https://nknuchatgpt-creator.github.io/nknu-world/>**
 
 ![高師大紙模型世界：行政大樓、圓環廣場與校門](preview.jpg)
 
